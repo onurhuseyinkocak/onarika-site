@@ -43,3 +43,10 @@ body.bk{--paper:#f6f1e3;--ink:#1d1a16;--pen:#b81d10;background:var(--paper) repe
 .bk-verdict{scroll-margin-top:140px}.bk-verdict[hidden]{display:none}.bk-verdict ul{margin:12px 0 18px;padding-left:20px;font:700 1.05rem/1.6 bktype,Courier,monospace}
 @media(max-width:760px){.bk-game li button{min-height:44px}}
 @media(prefers-reduced-motion:reduce){.bk-game li button i{transition:none}}
+.bk-game.done li button:not([aria-pressed=true]) i{color:#1d1a16a6}
+.bk-game.done li button:not([aria-pressed=true]){cursor:default;border-color:transparent}
+.bk-game li button{min-height:44px}
+.bk .bk-people>div,.bk .bk-people>div:nth-child(even){background:#f9f1df}
+.bk .bk-hero h1 small{text-wrap:balance}
+.bk a.bk-btn,.bk a.bk-format b{font-weight:400;font-size:.9rem}
+@media(max-width:760px){.bk a.bk-format b{font-size:.75rem}}
