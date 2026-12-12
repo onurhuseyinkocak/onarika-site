@@ -24,3 +24,6 @@ aside.bkp{box-sizing:border-box;display:block;position:relative;width:calc(100% 
 @keyframes bkp-spin{to{--bkp-a:360deg}}@keyframes bkp-float{50%{transform:translateY(-8px) rotate(-1.5deg)}}@keyframes bkp-sheen{0%,55%{left:-60%}85%,100%{left:130%}}
 @media(prefers-reduced-motion:reduce){aside.bkp,.bkp .bkp-art img,.bkp .bkp-buy a:after{animation:none}}
 @media(max-width:640px){aside.bkp{margin:32px auto}.bkp .bkp-grid{grid-template-columns:1fr}.bkp a.bkp-art{padding:18px}.bkp .bkp-art img{width:128px}.bkp .bkp-body{padding:16px 14px}.bkp a.bkp-title{font-size:26px}.bkp .bkp-buy{flex-wrap:nowrap;gap:6px}.bkp .bkp-buy a{min-width:0;font-size:13px}}
+.bkp .bkp-title em{display:inline-block}
+.bkp .bkp-body{align-self:center}
+.bkp a.bkp-art:focus-visible{outline-offset:-5px}
