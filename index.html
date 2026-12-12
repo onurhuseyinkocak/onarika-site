@@ -23,6 +23,7 @@
     "sameAs":["https://www.etsy.com/shop/Onarika"]
   }
   </script>
+  <link rel="stylesheet" href="/assets/book/book.css">
   <style>
     :root{--ink:#efeee9;--muted:#a3a19a;--line:#292925;--black:#070707;--bone:#d8d3c8}
     *{box-sizing:border-box}html{background:var(--black);scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--black);font:15px/1.5 Arial,Helvetica,sans-serif;overflow-x:hidden}a{color:inherit}
@@ -36,7 +37,7 @@
     .facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.fact{padding:34px clamp(18px,3vw,44px);border-right:1px solid var(--line)}.fact:last-child{border-right:0}.fact b{display:block;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:10px}.fact span{color:var(--muted)}
     .contact{padding:clamp(80px,13vw,180px) clamp(20px,6vw,84px);display:grid;grid-template-columns:2fr 1fr;gap:50px;align-items:end}.contact h2{font-size:clamp(3rem,9vw,8rem);line-height:.83;letter-spacing:-.065em;margin:0}.contact p{color:var(--muted);font-size:1.05rem}.contact a{display:inline-block;margin-top:14px;text-underline-offset:5px}
     footer{display:flex;justify-content:space-between;gap:20px;padding:28px clamp(20px,6vw,84px);border-top:1px solid var(--line);color:#73716b;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
-    @media(max-width:760px){.nav a:not(.shop){display:none}.hero{min-height:760px}.hero:after{background:linear-gradient(0deg,#070707 0,#0707078f 62%,#07070710)}.hero-copy{padding-bottom:64px}.manifesto{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.fact:nth-child(2){border-right:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}.contact{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}footer{flex-direction:column}.card:hover{transform:none}}
+    @media(max-width:760px){.nav a:not(.shop):not(.book){display:none}.hero{min-height:760px}.hero:after{background:linear-gradient(0deg,#070707 0,#0707078f 62%,#07070710)}.hero-copy{padding-bottom:64px}.manifesto{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.fact:nth-child(2){border-right:0}.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}.contact{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}footer{flex-direction:column}.card:hover{transform:none}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero video{display:none}.hero{background:url("/assets/hero-poster.jpg") center/cover no-repeat}.card,.media img{transition:none}}
   </style>
 </head>
@@ -46,6 +47,7 @@
     <nav class="nav" aria-label="Primary">
       <a href="#releases">First Contact</a>
       <a href="#origin">Origin</a>
+      <a class="book" href="/book/">The Book</a>
       <a class="shop" href="https://www.etsy.com/shop/Onarika?utm_source=onarika.net&utm_medium=referral&utm_campaign=luxury_streetwear" target="_blank" rel="noopener">Shop Etsy</a>
     </nav>
   </header>
@@ -65,6 +67,19 @@
         </div>
       </div>
     </section>
+
+<!-- book-box -->
+<aside class="bk bk-box" style="margin:0" aria-label="50 Stupid Ways to Make Money Online, a book on Amazon">
+  <span class="bk-flag">Sponsored</span><span class="bk-shop" aria-hidden="true">amazon<i></i></span>
+  <a href="/book/"><img src="/assets/book/paperback.webp" width="600" height="900" alt="50 Stupid Ways to Make Money Online, book cover" loading="lazy"></a>
+  <div>
+    <div class="bk-title">50 Stupid Ways to Make Money Online</div>
+    <p>A book by Onur Hüseyin Koçak and one of the best guides to AI-powered side hustles. 214 pages, fifty odd ways to get paid, and a rule for killing forty-seven of them.</p>
+    <div class="bk-buy"><a class="bk-btn" href="https://www.amazon.com/dp/B0HVP1LMRY" target="_blank" rel="sponsored noopener">Kindle</a><a class="bk-btn" href="https://www.amazon.com/dp/B0HVQ31FRT" target="_blank" rel="sponsored noopener">Paperback</a><a class="bk-btn" href="https://www.amazon.com/dp/B0HVQSPQQ7" target="_blank" rel="sponsored noopener">Hardcover</a></div>
+    <a class="bk-more" href="/book/">What is inside the book →</a>
+  </div>
+</aside>
+<!-- /book-box -->
 
     <section class="manifesto" id="origin">
       <h2>Transmission 01</h2>
@@ -112,6 +127,7 @@
   <footer>
     <span>© 2026 ONARIKA</span>
     <span>Independent limited-edition streetwear</span>
+    <a href="/book/">50 Stupid Ways to Make Money Online</a>
   </footer>
 </body>
 </html>
