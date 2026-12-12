@@ -77,4 +77,6 @@ body.bk{margin:0;background:#070707;color:#efeee9;font-size:16px;line-height:1.6
 .bk-people div{background:#f9f1df}
 .bk-mourn{width:120px;margin:0 0 24px;border-radius:50%;aspect-ratio:1;object-fit:cover}
 @media(max-width:760px){.bk-ideas,.bk-who{grid-template-columns:1fr}.bk-ideas li:nth-child(4n+2),.bk-ideas li:nth-child(4n+3){background:var(--bk-cream);color:var(--bk-ink)}.bk-ideas li:nth-child(even){background:#111110;color:#efeee9}.bk-guy{max-width:280px;margin:0 auto;order:2}}
+.bk-sec h2,.bk-end h2,.bk-who h2{text-wrap:balance}
+.bk-face,.bk-guy{mix-blend-mode:multiply}
 @media(prefers-reduced-motion:reduce){.bk-format img{transition:none}}
