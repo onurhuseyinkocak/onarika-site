@@ -16,7 +16,7 @@
 .bk a.bk-more{display:inline-block;margin-top:16px;color:var(--bk-cream);text-underline-offset:5px;font-size:.9rem}
 @media(max-width:640px){.bk-box{grid-template-columns:1fr}.bk-box img{width:160px}}
 
-/* /book/ page */
+/* book page */
 body.bk{margin:0;background:#070707;color:#efeee9;font-size:16px;line-height:1.6;overflow-x:hidden}
 .bk-top{height:58px;display:flex;justify-content:space-between;align-items:center;padding:0 clamp(18px,4vw,64px);border-bottom:1px solid #292925}
 .bk-top a{text-decoration:none;color:#efeee9;font-weight:900;letter-spacing:.34em;font-size:.9rem}
@@ -55,4 +55,8 @@ body.bk{margin:0;background:#070707;color:#efeee9;font-size:16px;line-height:1.6
 .bk-foot a{color:#d8d3c8;text-underline-offset:4px;margin-right:16px}
 @media(max-width:760px){.bk-lede,.bk-moves li{grid-template-columns:1fr}.bk-people{grid-template-columns:1fr 1fr}.bk-formats{background:linear-gradient(transparent 40%,var(--bk-ink) 40%)}.bk-format b{font-size:.62rem;letter-spacing:.06em}.bk-graves{grid-template-columns:repeat(10,1fr)}}
 @media(max-width:420px){.bk-people{grid-template-columns:1fr}}
+.bk-faq{margin:0;max-width:900px;border-top:1px solid #292925}
+.bk-faq div{padding:22px 0;border-bottom:1px solid #292925}
+.bk-faq dt{font-weight:900;font-size:1.15rem;color:var(--bk-cream);margin-bottom:6px}
+.bk-faq dd{margin:0;color:#c4c1b9}
 @media(prefers-reduced-motion:reduce){.bk-format img{transition:none}}
