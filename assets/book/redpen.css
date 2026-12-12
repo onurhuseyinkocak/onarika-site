@@ -1,0 +1,45 @@
+@font-face{font-family:bktype;src:url(/assets/book/type.woff2) format("woff2");font-display:swap}
+@font-face{font-family:bkhand;src:url(/assets/book/hand.woff2) format("woff2");font-display:swap}
+body.bk{--paper:#f6f1e3;--ink:#1d1a16;--pen:#b81d10;background:var(--paper) repeating-linear-gradient(transparent 0 31px,#9db3c94d 31px 32px);color:var(--ink)}
+.bk .bk-top{background:var(--paper);color:var(--ink);border-bottom:3px double #b81d1077}
+.bk .bk-top a,.bk .bk-top span{color:var(--ink)}
+.bk main>section,.bk .bk-hero,.bk .bk-who,.bk .bk-note,.bk .bk-end,.bk .bk-foot{background:transparent;color:var(--ink)}
+.bk main>section{border-bottom:2px dashed #1d1a1633}
+.bk h1,.bk h2,.bk h3{font-family:bktype,Courier,monospace;font-weight:400;text-transform:none;letter-spacing:0;color:var(--ink);text-shadow:none}
+.bk h1{line-height:1.05}.bk h2{line-height:1.12;font-size:clamp(1.9rem,4.4vw,3.4rem)}
+.bk h1 small{font-family:bktype,Courier,monospace;color:var(--ink)}
+.bk p,.bk dd,.bk dt,.bk li p{color:var(--ink)}
+.bk a,.bk .bk-sec>p a,.bk .bk-date a,.bk .bk-foot a{color:var(--ink)}
+.bk .bk-ideas li,.bk .bk-people>div{background:#fffdf5;color:var(--ink);border:2px solid var(--ink);box-shadow:6px 7px 0 #1d1a1626;rotate:-.6deg}
+.bk .bk-ideas li:nth-child(even),.bk .bk-people>div:nth-child(even){background:#fff3a8;color:var(--ink);rotate:.7deg}
+.bk .bk-ideas h3 a{color:var(--ink)}
+.bk .bk-who h3,.bk .bk-note h3{color:var(--pen)}
+.bk .bk-moves li{border-color:#1d1a1640}.bk .bk-moves h3{color:var(--pen)}
+.bk .bk-faq>div{border-color:#1d1a1640}
+.bk a.bk-btn,.bk a.bk-format b,.bk .bk-chips a{background:#fffdf5;color:var(--ink);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-family:bktype,Courier,monospace;letter-spacing:.04em}
+.bk a.bk-btn:first-child,.bk a.bk-format:first-child b,.bk .bk-feel a.bk-btn:first-child,.bk .bk-end a.bk-btn:first-child{background:var(--pen);border-color:var(--ink);color:#fff6df}
+.bk a.bk-format{color:var(--ink)}
+.bk .bk-formats,.bk .bk-split .bk-formats{background:none}
+.bk .bk-art,.bk .bk-guy,.bk .bk-face{background:#fff;border:8px solid #fff;box-shadow:0 6px 18px #0003;rotate:-1.5deg}
+.bk .bk-who .bk-guy{background:#f9f1df;border-color:#f9f1df}
+.bk .bk-people .bk-face{box-shadow:none;rotate:0deg;background:#f9f1df;border-color:#f9f1df}
+.bk .bk-obj{border:2px solid var(--ink)}
+.bk-pen{display:block;font-family:bkhand,cursive;font-size:clamp(1.9rem,3.2vw,2.8rem);line-height:1.05;color:var(--pen);rotate:-3deg;margin:18px 0;max-width:max-content}
+.bk a.bk-pen{color:var(--pen)}
+.bk-game{padding:clamp(40px,6vw,88px) clamp(16px,6vw,84px)}
+.bk-game ol{list-style:none;margin:24px 0 0;padding:0;columns:3 320px;column-gap:28px}
+.bk-game li{break-inside:avoid;margin:0 0 4px}
+.bk-game li button,.bk-game li span{display:inline-block;text-align:left;font:400 .98rem/1.35 bktype,Courier,monospace;color:var(--ink);background:none;border:2.5px solid transparent;padding:7px 10px;min-height:40px}
+.bk-game li button{cursor:pointer;touch-action:manipulation}
+@media(hover:hover){.bk-game li button:hover{border-color:#b81d1066;border-radius:45%/50%}}
+.bk-game li button:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+.bk-game li button i{font-style:normal;background:linear-gradient(var(--pen),var(--pen)) 0 55%/0 2.5px no-repeat;transition:background-size .25s ease,color .25s ease}
+.bk-game li button[aria-pressed=true]{border-color:var(--pen);border-radius:48% 52% 46% 54%/55% 50% 50% 45%;font-weight:700;rotate:-1deg}
+.bk-game.done li button:not([aria-pressed=true]) i{background-size:100% 2.5px;color:#1d1a1680}
+.bk-status{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;background:var(--paper);padding:12px 0;border-bottom:2px solid var(--ink)}
+.bk-status output{font:400 1.05rem bktype,Courier,monospace}
+.bk .bk-status button{font:400 .9rem bktype,Courier,monospace;min-height:44px;padding:0 16px;background:#fffdf5;color:var(--ink);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);cursor:pointer}
+.bk-verdict{margin:28px 0 0;padding:clamp(20px,3vw,36px);background:#fff3a8;border:2px solid var(--ink);box-shadow:8px 9px 0 #1d1a1626;max-width:720px}
+.bk-verdict{scroll-margin-top:140px}.bk-verdict[hidden]{display:none}.bk-verdict ul{margin:12px 0 18px;padding-left:20px;font:700 1.05rem/1.6 bktype,Courier,monospace}
+@media(max-width:760px){.bk-game li button{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.bk-game li button i{transition:none}}
