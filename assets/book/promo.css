@@ -27,3 +27,5 @@ aside.bkp{box-sizing:border-box;display:block;position:relative;width:calc(100% 
 .bkp .bkp-title em{display:inline-block}
 .bkp .bkp-body{align-self:center}
 .bkp a.bkp-art:focus-visible{outline-offset:-5px}
+main>aside.bkp:first-child{margin:14px auto}
+@media(max-width:640px){.bkp a.bkp-art{padding:12px}.bkp .bkp-art img{width:96px}}
